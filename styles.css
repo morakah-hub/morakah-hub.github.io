@@ -145,7 +145,7 @@ body::before {
 .where span { color: var(--haze); font-size: 15px; }
 
 /* Sections */
-.work, .log, .about, .contact {
+.work, .log, .fun, .about, .contact {
   max-width: calc(var(--max) + 2 * var(--gutter));
   margin: 0 auto;
   padding: clamp(72px, 10vw, 128px) var(--gutter) 0;
@@ -182,8 +182,11 @@ body::before {
   border-radius: var(--radius-m); background: var(--deck);
   border: 1px solid var(--rule);
 }
-.frame img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
-.frame:hover img { transform: scale(1.03); }
+.frame img, .frame video { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.frame:hover img, .frame:hover video { transform: scale(1.03); }
+
+/* Fun projects */
+.fun-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 36px); margin-top: 36px; max-width: 880px; }
 
 .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 20px; }
 .project h3 { font-size: 26px; line-height: 1.1; }
@@ -293,6 +296,7 @@ body::before {
   .where { grid-template-columns: 1fr; gap: 12px; }
   .where ul { grid-template-columns: 1fr; gap: 14px; }
   .rail { grid-auto-columns: 84%; }
+  .fun-grid { grid-template-columns: 1fr; }
   .rail-controls { display: none; }
   .timeline { grid-template-columns: 1fr; }
   .skills div { grid-template-columns: 1fr; gap: 2px; }

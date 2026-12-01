@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&f[]=switzer@400,500,600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -33,6 +33,7 @@
     <nav aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#log">Build log</a>
+      <a href="#fun">Fun</a>
       <a href="#about">About</a>
       <a class="nav-cta" href="mailto:mohamedessadakrakah@gmail.com">Email me</a>
     </nav>
@@ -77,11 +78,22 @@
 
       <div class="rail" id="rail" tabindex="0" role="region" aria-label="Projects, scrolls sideways">
         <article class="project" data-reveal>
+          <a class="frame" href="https://github.com/morakah-hub/TIWIZI-Robotics" target="_blank" rel="noreferrer" aria-label="Open the TIWIZI Robotics repo">
+            <video src="assets/video/tiwizi-pick-place.mp4" poster="assets/img/tiwizi.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Simulated Franka Panda arm picking up a block, carrying it around a blue obstacle and placing it on a target"></video>
+          </a>
+          <div class="project-top"><h3>TIWIZI Robotics</h3><span class="tag">Simulation lab</span></div>
+          <p class="credit">My robot-arm lab, coded with AI agents I direct</p>
+          <p class="blurb">A 7-joint Franka Panda arm in MuJoCo: PID, MPC and computed-torque control, collision-aware motion planning, and pick-and-place that works only through simulated contact and friction. It placed 120 of 120 blocks within 10 mm, up to 1.15 kg and around obstacles, and turned up a MuJoCo collision bug that's now reported upstream. Tiwizi is the Amazigh tradition of a community working together.</p>
+          <p class="stack">Python, MuJoCo, MPC (OSQP), RRT-Connect</p>
+          <div class="links"><a href="https://github.com/morakah-hub/TIWIZI-Robotics" target="_blank" rel="noreferrer">Repo</a><a href="https://github.com/google-deepmind/mujoco/issues/4030" target="_blank" rel="noreferrer">MuJoCo issue</a></div>
+        </article>
+
+        <article class="project" data-reveal>
           <a class="frame" href="#log" aria-label="Read the AWRAS build log">
             <img src="assets/img/awras.jpg" width="960" height="600" alt="AWRAS 1.2 flying wing sitting on its wooden launch catapult in a grass field" loading="lazy" decoding="async">
           </a>
-          <div class="project-top"><h3>AWRAS</h3><span class="tag">Rebuilding as 1.3</span></div>
-          <p class="blurb">My 3D-printed flying-wing UAV. Tailless delta, about 850 mm span, LW-PLA with carbon spars. Designed, built in Qatar, launched off a catapult I built, crashed, and now rebuilt.</p>
+          <div class="project-top"><h3>AWRAS</h3><span class="tag">1.3: first flight next</span></div>
+          <p class="blurb">My 3D-printed flying-wing UAV. Tailless delta, about 850 mm span, LW-PLA with carbon spars. Designed, built in Qatar, launched off a catapult I built, crashed, and rebuilt as 1.3 with a Raspberry Pi 5 that sees and steers it on its own.</p>
           <p class="stack">Onshape, XFOIL, INAV, LW-PLA, carbon fiber</p>
           <div class="links"><a href="#log">Build log</a><a href="https://github.com/morakah-hub/AWRAS-1.0" target="_blank" rel="noreferrer">Design repo</a></div>
         </article>
@@ -192,6 +204,36 @@
       </ol>
     </section>
 
+    <section class="fun" id="fun" aria-labelledby="fun-title">
+      <div class="section-head" data-reveal>
+        <h2 id="fun-title">Fun projects with AI agents</h2>
+      </div>
+      <p class="section-lede" data-reveal>Side projects where I pick the question and run the experiments, and AI agents write most of the code. It's how I explore fields I'm still learning, fast.</p>
+
+      <div class="fun-grid">
+        <article class="project" data-reveal>
+          <div class="frame">
+            <img src="assets/img/bai-lab.jpg" width="960" height="600" alt="Bar chart: the old bai brain reached 30.2% on handwritten digits; with dopamine as surprise, attention-gated feedback and sleep replay it reached 98.0%, close to 98.3% for a backprop network that sees the answers" loading="lazy" decoding="async">
+          </div>
+          <div class="project-top"><h3>bai lab</h3><span class="tag">Experiment</span></div>
+          <p class="credit">Brain-inspired AI</p>
+          <p class="blurb">Can a brain-like network learn to read digits when it's only ever told "right" or "wrong", never the answer? My first spiking brain plateaued at 30%. Making dopamine signal surprise, adding attention-gated feedback, and replaying memories in "sleep" took it to 98%, level with a network that's shown the answers. Bigger runs on MNIST are next.</p>
+          <p class="stack">Python, PyTorch, spiking neurons, evolution strategies</p>
+        </article>
+
+        <article class="project" data-reveal>
+          <a class="frame" href="fun/vikings-in-debt.html" target="_blank" rel="noreferrer" aria-label="Play the Vikings in Debt beta">
+            <img src="assets/img/vikings.jpg" width="960" height="600" alt="Vikings in Debt title screen over a low-poly island with a longhouse, pine trees, sheep and a village across the water" loading="lazy" decoding="async">
+          </a>
+          <div class="project-top"><h3>Vikings in Debt</h3><span class="tag">Playable beta</span></div>
+          <p class="credit">3D browser game</p>
+          <p class="blurb">A funny low-poly Viking raid. You and your crew owe Big Olaf 1,000 coins, so you sail the islands, chop, mine, hunt and drink, raid the warriors of Tikitoka, smash a town gate with a catapult, and ram your way into King Harald's castle. Needs a keyboard and mouse.</p>
+          <p class="stack">JavaScript, three.js, Web Audio</p>
+          <div class="links"><a href="fun/vikings-in-debt.html" target="_blank" rel="noreferrer">Play the beta</a></div>
+        </article>
+      </div>
+    </section>
+
     <section class="about" id="about" aria-labelledby="about-title">
       <figure class="about-photo" data-reveal>
         <img src="assets/img/preflight.jpg" width="800" height="960" alt="Mohamed-Essadak Rakah doing a preflight check on AWRAS 1.2 at a picnic table in the field" loading="lazy" decoding="async">
@@ -205,7 +247,8 @@
 
         <h3>What I'm working on now</h3>
         <ul class="now">
-          <li>Rebuilding as AWRAS 1.3 and finding the control issue that crashed 1.2.</li>
+          <li>Building TIWIZI Robotics, my robot-arm simulation lab. Next, the arm learns a model of its own dynamics, trained on my new desktop GPU.</li>
+          <li>Getting AWRAS 1.3 ready for its first flight, with the autonomous guidance from HackUMass on board.</li>
           <li>Upgrading the team's CNC router with a new spindle and a vacuum for carbon fiber dust, so it can cut CF sheets. It already cuts foam for our CF molds.</li>
           <li>Testing PromptoPal, now that it's fully assembled.</li>
         </ul>
