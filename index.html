@@ -81,10 +81,10 @@
           <a class="frame" href="https://github.com/morakah-hub/TIWIZI-Robotics" target="_blank" rel="noreferrer" aria-label="Open the TIWIZI Robotics repo">
             <video src="assets/video/tiwizi-pick-place.mp4" poster="assets/img/tiwizi.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Simulated Franka Panda arm picking up a block, carrying it around a blue obstacle and placing it on a target"></video>
           </a>
-          <div class="project-top"><h3>TIWIZI Robotics</h3><span class="tag">Simulation lab</span></div>
+          <div class="project-top"><h3>TIWIZI Robotics</h3><span class="tag">v0.9: world model</span></div>
           <p class="credit">My robot-arm lab, coded with AI agents I direct</p>
-          <p class="blurb">A 7-joint Franka Panda arm in MuJoCo: PID, MPC and computed-torque control, collision-aware motion planning, and pick-and-place that works only through simulated contact and friction. It placed 120 of 120 blocks within 10 mm, up to 1.15 kg and around obstacles, and turned up a MuJoCo collision bug that's now reported upstream. Tiwizi is the Amazigh tradition of a community working together.</p>
-          <p class="stack">Python, MuJoCo, MPC (OSQP), RRT-Connect</p>
+          <p class="blurb">A 7-joint Franka Panda arm in MuJoCo with model-predictive control, collision-aware planning, and pick-and-place through simulated contact only: 120 of 120 blocks placed within 10 mm, up to 1.15 kg. It recovers when a coworker moves the part (21 of 23 episodes), and in v0.9 it learned a model of its own dynamics that predicts well for about half a second, enough to reach 14 of 15 targets within 5 mm by planning with it alone. Tiwizi is the Amazigh tradition of a community working together.</p>
+          <p class="stack">Python, MuJoCo, MPC, RRT-Connect, PyTorch</p>
           <div class="links"><a href="https://github.com/morakah-hub/TIWIZI-Robotics" target="_blank" rel="noreferrer">Repo</a><a href="https://github.com/google-deepmind/mujoco/issues/4030" target="_blank" rel="noreferrer">MuJoCo issue</a></div>
         </article>
 
@@ -247,7 +247,7 @@
 
         <h3>What I'm working on now</h3>
         <ul class="now">
-          <li>Building TIWIZI Robotics, my robot-arm simulation lab. Next, the arm learns a model of its own dynamics, trained on my new desktop GPU.</li>
+          <li>Building TIWIZI Robotics. The arm now has a learned model of its own dynamics; next is keeping it accurate beyond half a second.</li>
           <li>Getting AWRAS 1.3 ready for its first flight, with the autonomous guidance from HackUMass on board.</li>
           <li>Upgrading the team's CNC router with a new spindle and a vacuum for carbon fiber dust, so it can cut CF sheets. It already cuts foam for our CF molds.</li>
           <li>Testing PromptoPal, now that it's fully assembled.</li>
